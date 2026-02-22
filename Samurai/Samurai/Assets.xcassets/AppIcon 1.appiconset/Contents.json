@@ -1,0 +1,14 @@
+{
+  "images" : [
+    {
+      "filename" : "AppIcon 1128x128@2x.png",
+      "idiom" : "mac",
+      "scale" : "2x",
+      "size" : "128x128"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
